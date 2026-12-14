@@ -92,7 +92,7 @@ An AI-powered Retrieval-Augmented Generation platform with document retrieval an
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/jamshaid-mushtaqq/">
+<a href="https://www.linkedin.com/in/jamshaid-mushtaq/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
 </a>
 
